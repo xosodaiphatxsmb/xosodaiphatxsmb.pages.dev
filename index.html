@@ -1,1 +1,630 @@
-hi pages dev
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XSMB - Cẩm Nang &amp; Tiện Ích Xổ Số Miền Bắc | Xổ Số Đại Phát</title>
+    <meta name="description" content="Xổ Số Đại Phát - Góc chia sẻ thông tin, cẩm nang, tiện ích tham khảo ket qua xo so mien Bac và giao lưu cộng đồng dò vé số thư giãn mỗi ngày.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://xosodaiphatxsmb.pages.dev/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:site_name" content="Xổ Số Đại Phát">
+    <meta property="og:title" content="XSMB - Cẩm Nang &amp; Tiện Ích Xổ Số Miền Bắc | Xổ Số Đại Phát">
+    <meta property="og:description" content="Xổ Số Đại Phát - Góc chia sẻ thông tin, cẩm nang, tiện ích tham khảo ket qua xo so mien Bac và giao lưu cộng đồng dò vé số thư giãn mỗi ngày.">
+    <meta property="og:url" content="https://xosodaiphatxsmb.pages.dev/">
+    <meta property="og:image" content="https://cdn.upanhlaylink.com/i/5zQBwQU2.jpg">
+    <meta property="og:image:alt" content="Logo Xổ Số Đại Phát">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@xosodaiphatxsmb">
+    <meta name="twitter:title" content="XSMB - Cẩm Nang &amp; Tiện Ích Xổ Số Miền Bắc | Xổ Số Đại Phát">
+    <meta name="twitter:description" content="Xổ Số Đại Phát - Góc chia sẻ thông tin, cẩm nang, tiện ích tham khảo ket qua xo so mien Bac và giao lưu cộng đồng dò vé số thư giãn mỗi ngày.">
+    <meta name="twitter:image" content="https://cdn.upanhlaylink.com/i/5zQBwQU2.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://cdn.upanhlaylink.com/i/5zQBwQU2.jpg">
+
+    <!-- Dữ liệu có cấu trúc JSON-LD chuẩn SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://xosodaiphatxsmb.pages.dev/#organization",
+          "name": "Xổ Số Đại Phát",
+          "url": "https://xosodaiphatxsmb.pages.dev/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cdn.upanhlaylink.com/i/5zQBwQU2.jpg",
+            "width": 108,
+            "height": 108
+          },
+          "sameAs": [
+            "https://www.youtube.com/@xosodaiphatcom",
+            "https://x.com/xosodaiphatxsmb",
+            "https://www.pinterest.com/xosodaiphatxsmb"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://xosodaiphatxsmb.pages.dev/#website",
+          "url": "https://xosodaiphatxsmb.pages.dev/",
+          "name": "Xổ Số Đại Phát",
+          "description": "Cẩm Nang & Tiện Ích Xổ Số Miền Bắc | Xổ Số Đại Phát",
+          "publisher": {
+            "@id": "https://xosodaiphatxsmb.pages.dev/#organization"
+          },
+          "inLanguage": "vi-VN"
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://xosodaiphatxsmb.pages.dev/#blog",
+          "url": "https://xosodaiphatxsmb.pages.dev/",
+          "name": "Bài Viết Mới Nhất – Cẩm Nang & Chia Sẻ | Xổ Số Đại Phát",
+          "description": "Góc chia sẻ thông tin, cẩm nang và tiện ích tham khảo Xổ Số Miền Bắc (XSMB).",
+          "publisher": {
+            "@id": "https://xosodaiphatxsmb.pages.dev/#organization"
+          },
+          "inLanguage": "vi-VN"
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Tải font chữ tiếng Việt hiện đại, rõ ràng (Inter & Be Vietnam Pro) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. BẢNG MÀU HIỆN ĐẠI (MODERN EDITORIAL & SOFT SURFACE)
+           ========================================================================== */
+        :root {
+            --bg-body: #f3f5f8;
+            --bg-card: #ffffff;
+            --bg-subtle: #f8fafc;
+            --text-primary: #18202c;
+            --text-secondary: #4a5568;
+            --text-muted: #718096;
+
+            /* Accent đỏ hiện đại & vàng ấm tiết chế */
+            --brand-red: #c81e1e;
+            --brand-red-dark: #9b1c1c;
+            --brand-red-tint: #fef2f2;
+            --brand-red-border: #fecaca;
+            --brand-gold: #d97706;
+            --brand-amber: #f59e0b;
+            --brand-gold-tint: #fffbeb;
+
+            --border-color: #e5e9f0;
+            --shadow-card: 0 6px 24px -6px rgba(24, 32, 44, 0.06), 0 2px 6px -1px rgba(24, 32, 44, 0.03);
+            --shadow-hover: 0 12px 28px -8px rgba(24, 32, 44, 0.1), 0 4px 10px -2px rgba(24, 32, 44, 0.04);
+            --radius-lg: 16px;
+            --radius-md: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-body);
+            background-image: radial-gradient(circle at top left, rgba(200, 30, 30, 0.035), transparent 36%),
+                              radial-gradient(circle at top right, rgba(245, 158, 11, 0.04), transparent 34%);
+            color: var(--text-primary);
+            line-height: 1.7;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.22s ease;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ==========================================================================
+           2. HEADER HIỆN ĐẠI (GLASS / CLEAN SURFACE)
+           ========================================================================== */
+        .site-header {
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .site-header::before {
+            content: "";
+            display: block;
+            height: 3px;
+            background: linear-gradient(90deg, var(--brand-red) 0%, var(--brand-amber) 55%, #fbbf24 100%);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 15px 0;
+        }
+
+        .brand-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .brand-link:hover .brand-title {
+            color: var(--brand-red);
+        }
+
+        .brand-logo {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            object-fit: cover;
+            border: 1.5px solid var(--brand-red-border);
+            box-shadow: 0 4px 12px rgba(200, 30, 30, 0.1);
+            flex-shrink: 0;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.25;
+            transition: color 0.2s ease;
+        }
+
+        .brand-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-top: 2px;
+        }
+
+        /* ==========================================================================
+           3. BỐ CỤC CHÍNH 2 CỘT
+           ========================================================================== */
+        .main-wrapper {
+            flex: 1;
+            padding: 36px 0 52px;
+        }
+
+        .layout-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 68%) minmax(0, 32%);
+            gap: 28px;
+            align-items: start;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-card);
+            padding: 28px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 20px;
+            background: linear-gradient(180deg, var(--brand-red), var(--brand-amber));
+            border-radius: 999px;
+        }
+
+        /* Trạng thái chờ bài viết */
+        .empty-blog-box {
+            background: linear-gradient(180deg, #fafbfd 0%, #f4f6fa 100%);
+            border: 1.5px dashed #d6dde8;
+            border-radius: var(--radius-md);
+            padding: 64px 24px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .empty-icon-wrap {
+            width: 64px;
+            height: 64px;
+            background-color: var(--brand-red-tint);
+            color: var(--brand-red);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            border: 1px solid var(--brand-red-border);
+        }
+
+        .empty-message {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .empty-subtext {
+            font-size: 0.925rem;
+            color: var(--text-muted);
+            max-width: 430px;
+        }
+
+        /* ==========================================================================
+           4. SIDEBAR
+           ========================================================================== */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .sidebar-title {
+            font-size: 1.025rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sidebar-title span.accent-bar {
+            width: 4px;
+            height: 16px;
+            background: linear-gradient(180deg, var(--brand-red), var(--brand-amber));
+            border-radius: 999px;
+        }
+
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .about-text {
+            font-size: 0.925rem;
+            color: var(--text-secondary);
+            line-height: 1.75;
+            text-align: left;
+        }
+
+        .inline-brand-link {
+            color: var(--brand-red);
+            font-weight: 600;
+            background-color: var(--brand-red-tint);
+            padding: 1px 6px;
+            border-radius: 6px;
+            border-bottom: 1.5px solid rgba(200, 30, 30, 0.3);
+        }
+
+        .inline-brand-link:hover {
+            color: var(--brand-red-dark);
+            background-color: #fee2e2;
+            border-bottom-color: var(--brand-red-dark);
+        }
+
+        /* Danh sách mạng xã hội */
+        .social-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-item-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 14px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            background-color: var(--bg-subtle);
+            color: var(--text-primary);
+            font-weight: 500;
+            font-size: 0.93rem;
+        }
+
+        .social-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: transform 0.2s ease;
+        }
+
+        .social-item-link:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+            background-color: #ffffff;
+        }
+
+        .social-youtube .social-icon {
+            background-color: #fee2e2;
+            color: #dc2626;
+        }
+        .social-youtube:hover {
+            border-color: #fca5a5;
+        }
+
+        .social-x .social-icon {
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+        .social-x:hover {
+            border-color: #cbd5e1;
+        }
+
+        .social-pinterest .social-icon {
+            background-color: #ffe4e6;
+            color: #e11d48;
+        }
+        .social-pinterest:hover {
+            border-color: #fda4af;
+        }
+
+        .external-arrow {
+            color: var(--text-muted);
+            opacity: 0.75;
+        }
+
+        /* ==========================================================================
+           5. FOOTER
+           ========================================================================== */
+        .site-footer {
+            background-color: #ffffff;
+            border-top: 1px solid var(--border-color);
+            padding: 24px 0;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            text-align: center;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           6. RESPONSIVE
+           ========================================================================== */
+        @media (max-width: 860px) {
+            .layout-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .brand-logo {
+                width: 46px;
+                height: 46px;
+                border-radius: 12px;
+            }
+
+            .brand-title {
+                font-size: 1.18rem;
+            }
+
+            .main-wrapper {
+                padding: 24px 0 36px;
+            }
+
+            .card {
+                padding: 20px;
+                border-radius: 14px;
+            }
+
+            .empty-blog-box {
+                padding: 48px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PHẦN HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="https://xosodaiphatxsmb.pages.dev/" class="brand-link" title="XSMB - Cẩm Nang & Tiện Ích Xổ Số Miền Bắc | Xổ Số Đại Phát">
+                <img 
+                    src="https://cdn.upanhlaylink.com/i/5zQBwQU2.jpg" 
+                    alt="Logo Xổ Số Đại Phát" 
+                    width="52"
+                    height="52"
+                    class="brand-logo"
+                    onerror="this.onerror=null; this.src='https://placehold.co/108x108/c81e1e/ffffff?text=%C4%90P';"
+                >
+                <div class="brand-text">
+                    <h1 class="brand-title">Xổ Số Đại Phát</h1>
+                    <p class="brand-subtitle">Cẩm Nang &amp; Tiện Ích Xổ Số Miền Bắc</p>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- PHẦN NỘI DUNG CHÍNH -->
+    <main class="main-wrapper">
+        <div class="container layout-grid">
+            
+            <!-- CỘT TRÁI: DANH SÁCH BÀI VIẾT BLOG -->
+            <section class="card" aria-labelledby="blog-heading">
+                <div class="section-header">
+                    <h2 id="blog-heading" class="section-title">Bài Viết Mới Nhất – Cẩm Nang &amp; Chia Sẻ</h2>
+                </div>
+
+                <div class="empty-blog-box">
+                    <div class="empty-icon-wrap" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <p class="empty-message">Sẽ được cập nhật tại đây trong thời gian tới</p>
+                    <p class="empty-subtext">
+                        Chuyên mục cẩm nang, tiện ích tham khảo XSMB và chia sẻ kinh nghiệm đang được hoàn thiện. Mời bạn quay lại theo dõi trong các bản cập nhật sắp tới.
+                    </p>
+                </div>
+            </section>
+
+            <!-- CỘT PHẢI: GIỚI THIỆU & MẠNG XÃ HỘI -->
+            <aside class="sidebar" aria-label="Thông tin giới thiệu và mạng xã hội">
+                
+                <section class="card" aria-labelledby="about-heading">
+                    <h2 id="about-heading" class="sidebar-title">
+                        <span class="accent-bar" aria-hidden="true"></span>
+                        Giới Thiệu
+                    </h2>
+                    <div class="about-content">
+                        <p class="about-text">
+                            Xin chào mọi người! Mình mở góc nhỏ này như một nơi thư giãn bình dị để trò chuyện và giao lưu cùng những ai yêu thích nhịp sống chậm rãi mỗi khi chiều buông. Sau cả ngày dài tập trung làm việc, việc dành ra ít phút gác lại mọi bận rộn để tận hưởng không gian yên tĩnh cuối ngày luôn giúp tinh thần nhẹ nhõm hơn hẳn.
+                        </p>
+                        <p class="about-text">
+                            Khi đồng hồ điểm đúng 18h15 mỗi buổi tối, giữa không khí dịu mát lúc lên đèn, mình thường pha một ấm trà nóng và mở trang Xổ số Đại Phát trên màn hình. Đây là thói quen quen thuộc giúp mình cập nhật <a href="https://xosodaiphat.com/xsmb-xo-so-mien-bac.html" target="_blank" rel="noopener" class="inline-brand-link" title="Xem ket qua xo so mien Bac trực tiếp tại Xổ Số Đại Phát">ket qua xo so mien Bac</a> một cách gọn gàng, trực quan nhất. Từng hàng số từ giải đặc biệt xuống tới giải bảy của các đài khu vực phía Bắc đều hiển thị rõ nét theo thời gian diễn ra, giúp việc đối chiếu từng tấm vé trên tay trở nên nhanh chóng và không hề rối mắt.
+                        </p>
+                        <p class="about-text">
+                            Xuyên suốt các ngày trong tuần từ thứ 2 đến Chủ nhật, dù cầm trên tay tờ vé phát hành từ thủ đô Hà Nội hay các tỉnh thành lân cận, khoảnh khắc vừa nhâm nhi tách trà ấm vừa thong thả dõi theo từng vòng quay luôn là nét giải trí dân dã giúp khép lại một ngày làm việc thật bình yên.
+                        </p>
+                        <p class="about-text">
+                            Rất vui được làm quen và kết nối cùng tất cả các bạn có chung sở thích nhẹ nhàng này!
+                        </p>
+                    </div>
+                </section>
+
+                <section class="card" aria-labelledby="social-heading">
+                    <h2 id="social-heading" class="sidebar-title">
+                        <span class="accent-bar" aria-hidden="true"></span>
+                        Kết Nối Mạng Xã Hội
+                    </h2>
+                    <ul class="social-list">
+                        <li>
+                            <a href="https://www.youtube.com/@xosodaiphatcom" target="_blank" rel="noopener noreferrer" class="social-item-link social-youtube" aria-label="Kênh YouTube chính thức của Xổ Số Đại Phát">
+                                <span class="social-left">
+                                    <span class="social-icon" aria-hidden="true">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                        </svg>
+                                    </span>
+                                    <span>YouTube</span>
+                                </span>
+                                <svg class="external-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://x.com/xosodaiphatxsmb" target="_blank" rel="noopener noreferrer" class="social-item-link social-x" aria-label="Trang X (Twitter) chính thức của Xổ Số Đại Phát">
+                                <span class="social-left">
+                                    <span class="social-icon" aria-hidden="true">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                        </svg>
+                                    </span>
+                                    <span>X (Twitter)</span>
+                                </span>
+                                <svg class="external-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.pinterest.com/xosodaiphatxsmb" target="_blank" rel="noopener noreferrer" class="social-item-link social-pinterest" aria-label="Trang Pinterest chính thức của Xổ Số Đại Phát">
+                                <span class="social-left">
+                                    <span class="social-icon" aria-hidden="true">
+                                        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.367 18.62 0 12.017 0z"/>
+                                        </svg>
+                                    </span>
+                                    <span>Pinterest</span>
+                                </span>
+                                <svg class="external-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+            </aside>
+        </div>
+    </main>
+
+    <!-- PHẦN CHÂN TRANG -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Xổ Số Đại Phát. Nội dung mang tính chất chia sẻ thông tin và giao lưu cộng đồng.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
