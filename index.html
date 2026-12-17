@@ -210,7 +210,7 @@
         }
 
         /* ==========================================================================
-           3. BỐ CỤC CHÍNH 2 CỘT
+           3. BỐ CỤC CHÍNH 2 CỘT & DANH SÁCH BÀI VIẾT
            ========================================================================== */
         .main-wrapper {
             flex: 1;
@@ -260,43 +260,116 @@
             border-radius: 999px;
         }
 
-        /* Trạng thái chờ bài viết */
-        .empty-blog-box {
-            background: linear-gradient(180deg, #fafbfd 0%, #f4f6fa 100%);
-            border: 1.5px dashed #d6dde8;
-            border-radius: var(--radius-md);
-            padding: 64px 24px;
-            text-align: center;
+        .post-list {
             display: flex;
             flex-direction: column;
-            align-items: center;
-            justify-content: center;
+            gap: 20px;
         }
 
-        .empty-icon-wrap {
-            width: 64px;
-            height: 64px;
+        .post-card {
+            display: grid;
+            grid-template-columns: 220px minmax(0, 1fr);
+            gap: 20px;
+            padding: 18px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            background-color: var(--bg-subtle);
+            transition: all 0.22s ease;
+        }
+
+        .post-card:hover {
+            background-color: #ffffff;
+            border-color: var(--brand-red-border);
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+
+        .post-thumb-link {
+            display: block;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            aspect-ratio: 16 / 11;
+            background-color: #e2e8f0;
+        }
+
+        .post-thumb-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.28s ease;
+        }
+
+        .post-card:hover .post-thumb-img {
+            transform: scale(1.03);
+        }
+
+        .post-card-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .post-card-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px 14px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .post-card-badge {
             background-color: var(--brand-red-tint);
             color: var(--brand-red);
-            border-radius: 18px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 18px;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 999px;
             border: 1px solid var(--brand-red-border);
         }
 
-        .empty-message {
-            font-size: 1.1rem;
-            font-weight: 600;
+        .post-card-title {
+            font-size: 1.15rem;
+            font-weight: 700;
             color: var(--text-primary);
-            margin-bottom: 8px;
+            line-height: 1.4;
         }
 
-        .empty-subtext {
-            font-size: 0.925rem;
+        .post-card-title a:hover {
+            color: var(--brand-red);
+        }
+
+        .post-card-excerpt {
+            font-size: 0.91rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .post-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 6px;
+            font-size: 0.84rem;
             color: var(--text-muted);
-            max-width: 430px;
+        }
+
+        .post-read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: 600;
+            color: var(--brand-red);
+        }
+
+        .post-read-more:hover {
+            color: var(--brand-red-dark);
         }
 
         /* ==========================================================================
@@ -355,7 +428,6 @@
             border-bottom-color: var(--brand-red-dark);
         }
 
-        /* Danh sách mạng xã hội */
         .social-list {
             list-style: none;
             display: flex;
@@ -454,6 +526,13 @@
             }
         }
 
+        @media (max-width: 640px) {
+            .post-card {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+        }
+
         @media (max-width: 576px) {
             .brand-logo {
                 width: 46px;
@@ -472,10 +551,6 @@
             .card {
                 padding: 20px;
                 border-radius: 14px;
-            }
-
-            .empty-blog-box {
-                padding: 48px 16px;
             }
         }
     </style>
@@ -512,21 +587,42 @@
                     <h2 id="blog-heading" class="section-title">Bài Viết Mới Nhất – Cẩm Nang &amp; Chia Sẻ</h2>
                 </div>
 
-                <div class="empty-blog-box">
-                    <div class="empty-icon-wrap" aria-hidden="true">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                            <polyline points="14 2 14 8 20 8"></polyline>
-                            <line x1="16" y1="13" x2="8" y2="13"></line>
-                            <line x1="16" y1="17" x2="8" y2="17"></line>
-                            <polyline points="10 9 9 9 8 9"></polyline>
-                        </svg>
-                    </div>
-                    <p class="empty-message">Sẽ được cập nhật tại đây trong thời gian tới</p>
-                    <p class="empty-subtext">
-                        Chuyên mục cẩm nang, tiện ích tham khảo XSMB và chia sẻ kinh nghiệm đang được hoàn thiện. Mời bạn quay lại theo dõi trong các bản cập nhật sắp tới.
-                    </p>
-                </div>
+                <div class="post-list">
+    <article class="post-card">
+        <a href="https://xosodaiphatxsmb.pages.dev/xo-so-mien-bac-don-xem-ket-qua-de-theo-doi-hang-ngay/" class="post-thumb-link" aria-label="Xổ Số Miền Bắc: Đón Xem Kết Quả Dễ Theo Dõi Hàng Ngày">
+            <img 
+                src="https://i.pinimg.com/736x/17/77/da/1777da1f2be92e8b2372531a76ab2454.jpg" 
+                alt="Đón xem kết quả Xổ Số Miền Bắc dễ theo dõi hàng ngày" 
+                class="post-thumb-img"
+                loading="lazy"
+            >
+        </a>
+
+        <div class="post-card-content">
+            <div>
+                <h3 class="post-card-title">
+                    <a href="https://xosodaiphatxsmb.pages.dev/xo-so-mien-bac-don-xem-ket-qua-de-theo-doi-hang-ngay/">
+                        Xổ Số Miền Bắc: Đón Xem Kết Quả Dễ Theo Dõi Hàng Ngày
+                    </a>
+                </h3>
+
+                <p class="post-card-excerpt" style="margin-top: 8px;">
+                    Cập nhật Xổ Số Miền Bắc dễ theo dõi, rõ ràng mỗi ngày. Nắm bắt khung giờ quay thưởng từ 18h10, lịch mở thưởng các đài và cơ cấu giải chi tiết nhanh chóng.
+                </p>
+            </div>
+
+            <div class="post-card-footer">
+                <a href="https://xosodaiphatxsmb.pages.dev/xo-so-mien-bac-don-xem-ket-qua-de-theo-doi-hang-ngay/" class="post-read-more">
+                    Đọc bài viết
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </article>
+</div>
             </section>
 
             <!-- CỘT PHẢI: GIỚI THIỆU & MẠNG XÃ HỘI -->
